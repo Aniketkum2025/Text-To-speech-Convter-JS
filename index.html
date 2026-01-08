@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <title>Text to Speech - Converter</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body class="bg-gray-100">
+
+    <div class="w-full h-screen flex flex-col items-center justify-center 
+                bg-gradient-to-r from-blue-500 to-pink-500 px-4">
+
+        <!-- Heading -->
+        <h1 class="text-white text-3xl sm:text-4xl font-bold mb-8 sm:mb-10 text-center">
+            Text to Speech <span class="text-yellow-300">Converter</span>
+        </h1>
+
+        <!-- Textarea -->
+        <textarea placeholder="Write anything here..." class="w-full sm:w-[600px] h-[200px] sm:h-[250px] bg-white/20 backdrop-blur-lg text-white 
+                         placeholder:text-white/70 border border-white/30 outline-none 
+                         p-4 sm:p-6 rounded-2xl mb-8 sm:mb-10 shadow-xl resize-none">
+        </textarea>
+
+        <!-- Dropdown + Button Row -->
+        <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center items-center w-full sm:w-auto">
+
+            <!-- Dropdown -->
+            <div class="relative w-full sm:w-[300px]">
+                <select class="w-full appearance-none bg-white/20 backdrop-blur-xl text-gray-900 border border-white/40
+                   p-3 pr-12 rounded-2xl outline-none shadow-xl px-4
+                   hover:bg-white/30 focus:bg-white/30 transition-all duration-300 cursor-pointer">
+                    <option class="text-black">Select Voice</option>
+                </select>
+
+                <!-- Dropdown Icon -->
+                <i class="fa-solid fa-chevron-down text-white/90 absolute right-4 top-1/2 
+                          -translate-y-1/2 pointer-events-none"></i>
+            </div>
+
+            <!-- Button -->
+            <button class="w-full sm:w-[150px] px-5 py-3 bg-gradient-to-r from-blue-600 to-blue-400 text-white font-semibold 
+                       rounded-full shadow-lg hover:shadow-2xl hover:from-pink-500 hover:to-red-400
+                       active:scale-95 transition-all duration-300 flex items-center 
+                       justify-center gap-3">
+
+                <i class="fa-solid fa-play text-white text-xl"></i>
+                Listen
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
